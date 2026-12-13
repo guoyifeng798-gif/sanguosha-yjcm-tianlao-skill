@@ -1,0 +1,9 @@
+{
+ "scheme": 2003,
+ "protect_schemes": [
+  2002
+ ],
+ "rank": "auto",
+ "offline_ban_total": 340,
+ "note": "scheme=只允许改的方案; protect_schemes=绝不碰的方案; rank=auto(按游戏天牢上限自动判)|normal(普通官阶)|big(大将军/大司马)"
+}
